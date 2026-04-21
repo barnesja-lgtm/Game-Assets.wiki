@@ -1,37 +1,37 @@
 Welcome to the Game-Assets wiki!
 ## Overview
-
+i'm making this locker to use in my video game later i will have 2-3 weeks to do this, in this time i will be modelling, rigging and texturing.
 
 
 ## End Users
-
+the end user will be people playing our game. and the locker will be used to store items and supplies.
 
 
 ## Requirements
 
-- parry attacks
-    - two different types of parrying (physical and ranged)
-    - punishment for missing
-    - perfect parry (when the first frame of your parry hits an attack)
-- point/style tarking system
-    - goes down with time and missing
-    - kill enemies and doing cool and extra stuff gives you extra points
-    - instead of the traditional HP system when the points get to low
-- different weapons
-    - can switch between different weapons
-    - different variations of the same weapons
-    - alternate weapon attacks
+- 
+    - 
+    - 
+    - 
+- 
+    - 
+    - 
+    - 
+-
+    - 
+    - 
+    -
 
 
 ## Implications
 
 ### Aesthetics
->Aesthetics is...and is important in my project because…
+>Aesthetics is...and is important in my project because…  it gives the game depth and how it looks making the game feel polished and finished
 
->I will address this by...
+>I will address this by... 
 
 ### Functionality
->Functionality is...and is important in my project because…
+>Functionality is...and is important in my project because…  it makes the asset useable 
 
 >I will address this by...
 
