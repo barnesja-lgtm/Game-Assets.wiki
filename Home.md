@@ -9,18 +9,18 @@ the end user will be people playing our game. and the locker will be used to sto
 
 ## Requirements
 
-- 
+- ascetics 
+    - the inside will have the two inner shelves to hold different items 
+    - the door will look like its on a hinge
     - 
+- rigging
+    - the rig will swing open instead of sliding
+    - it wont clip with external mesh not ground the game
+    - will open straight and not on an angle 
+- texturing
+    - metal
+    - worn exterior 
     - 
-    - 
-- 
-    - 
-    - 
-    - 
--
-    - 
-    - 
-    -
 
 
 ## Implications
