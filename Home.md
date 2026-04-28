@@ -28,19 +28,19 @@ the end user will be people playing our game. and the locker will be used to sto
 ### Aesthetics
 >Aesthetics is...and is important in my project because…  it gives the game depth and how it looks making the game feel polished and finished
 
->I will address this by... 
+>I will address this by. asking my pairs about the game scenes and wether the assets fit the aesthetics 
 
 ### Functionality
->Functionality is...and is important in my project because…  it makes the asset useable 
+>Functionality is... it makes the asset useable and makes the game feels more than just for aesthetics and is important in my project because…   
 
->I will address this by...
+>I will address this by. by making them easy to use
 
 ### Usability
->Usability is...and is important in my project because…
+>Usability is. how easy it feels to use and how its implemented into the game. and is important in my project because if the game has assets that aren't useable it makes the game feel incomplete and sometime can stop progression and make it unplayable
 
->I will address this by...
+>I will address this by. getting people to test the game s well as myself to make sure everything can be used as intended
 
 ### Intellectual Property
->Usability is...and is important in my project because…
+>Usability is. someones  and is important in my project because…
 
->I will address this by...
+>I will address this by. adding them to the credits and following how they wish for their asset/ property to be used.
